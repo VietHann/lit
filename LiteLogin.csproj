@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <AssemblyName>LiteLogin</AssemblyName>
+    <RootNamespace>LiteLogin</RootNamespace>
+    <ApplicationIcon>Assets\LiteLogin.ico</ApplicationIcon>
+    <Version>1.2.0</Version>
+    <AssemblyVersion>1.2.0.0</AssemblyVersion>
+    <FileVersion>1.2.0.0</FileVersion>
+    <Product>LiteLogin</Product>
+    <Company>LiteLogin Desktop</Company>
+    <Description>LiteLogin — Trình quản lý đa Profile trình duyệt siêu nhẹ</Description>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Setup\**;ReleaseApp\**;AdminKeyTool\**;Server\**" />
+    <EmbeddedResource Remove="Setup\**;ReleaseApp\**;AdminKeyTool\**;Server\**" />
+    <None Remove="Setup\**;ReleaseApp\**;AdminKeyTool\**;Server\**" />
+  </ItemGroup>
+
+</Project>

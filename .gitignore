@@ -1,0 +1,7 @@
+**/bin/
+**/obj/
+.omx/
+Z:*/
+AdminKeyTool/owner_ecdsa_keypair.json
+.env
+.env.*

@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <AssemblyName>LiteLogin-Admin</AssemblyName>
+    <RootNamespace>LiteLogin.Admin</RootNamespace>
+    <ApplicationIcon>..\Assets\LiteLogin.ico</ApplicationIcon>
+    <Version>1.2.0</Version>
+    <Product>LiteLogin Owner KeyGen</Product>
+    <Description>Công cụ cấp khóa bản quyền ECDSA P-256 dành riêng cho Chủ phần mềm LiteLogin</Description>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+</Project>

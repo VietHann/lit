@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <AssemblyName>LiteLogin-Setup</AssemblyName>
+    <RootNamespace>LiteLogin.Setup</RootNamespace>
+    <ApplicationIcon>..\Assets\LiteLogin.ico</ApplicationIcon>
+    <Version>1.2.0</Version>
+    <Product>LiteLogin Installer</Product>
+    <Description>Bộ cài đặt LiteLogin Desktop cho Windows</Description>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="..\ReleaseApp\Portable\LiteLogin.exe" LogicalName="LiteLogin.Payload.exe" />
+    <EmbeddedResource Include="..\ReleaseApp\Portable\litelogin.guard" LogicalName="LiteLogin.Payload.guard" />
+  </ItemGroup>
+
+</Project>
